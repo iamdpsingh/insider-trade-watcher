@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 from jsonschema import Draft202012Validator
 
-from av_insider_trade_watcher.boundary import (
+from insider_trade_watcher.boundary import (
     Policy,
     Request,
     Result,
@@ -18,7 +18,7 @@ from av_insider_trade_watcher.boundary import (
     execute,
     read_json,
 )
-from av_insider_trade_watcher.engine import Options, payload_schema
+from insider_trade_watcher.engine import Options, payload_schema
 
 ROOT = Path(__file__).resolve().parents[1]
 NOW = datetime(2026, 12, 5, 12, tzinfo=UTC)
@@ -160,7 +160,7 @@ def test_json_duplicate_nonfinite_and_byte_budget(tmp_path):
 
 
 def test_cli_real_process_and_redacted_errors(tmp_path):
-    args = [sys.executable, "-m", "av_insider_trade_watcher"]
+    args = [sys.executable, "-m", "insider_trade_watcher"]
     result = subprocess.run(
         [
             *args,
@@ -229,7 +229,7 @@ def test_cli_real_process_and_redacted_errors(tmp_path):
 
 @pytest.mark.parametrize("kind", ["request", "result", "policy", "payload", "options"])
 def test_schema_command_inprocess(monkeypatch, capsys, kind):
-    from av_insider_trade_watcher.boundary import main
+    from insider_trade_watcher.boundary import main
 
     monkeypatch.setattr(sys, "argv", ["cli", "schema", "--kind", kind])
     assert main() == 0
@@ -238,7 +238,7 @@ def test_schema_command_inprocess(monkeypatch, capsys, kind):
 
 @pytest.mark.parametrize("format", ["json", "markdown"])
 def test_run_command_inprocess(monkeypatch, capsys, format):
-    from av_insider_trade_watcher.boundary import main
+    from insider_trade_watcher.boundary import main
 
     monkeypatch.setattr(
         sys,
@@ -262,7 +262,7 @@ def test_run_command_inprocess(monkeypatch, capsys, format):
 
 
 def test_missing_file_cli_rejected(monkeypatch, capsys):
-    from av_insider_trade_watcher.boundary import main
+    from insider_trade_watcher.boundary import main
 
     monkeypatch.setattr(
         sys,

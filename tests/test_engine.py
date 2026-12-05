@@ -4,7 +4,7 @@ from decimal import Decimal
 
 import pytest
 
-from av_insider_trade_watcher.boundary import digest, execute
+from insider_trade_watcher.boundary import digest, execute
 
 
 def calculate(sample, policy):

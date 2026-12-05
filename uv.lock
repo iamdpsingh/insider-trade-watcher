@@ -12,7 +12,7 @@ wheels = [
 ]
 
 [[package]]
-name = "arthaventure-insider-trade-watcher"
+name = "insider-trade-watcher"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
