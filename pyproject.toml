@@ -19,6 +19,7 @@ LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
+insider-trade-watcher-workspace = "insider_trade_watcher.workspace:main"
 insider-trade-watcher = "insider_trade_watcher.boundary:main"
 
 [dependency-groups]
