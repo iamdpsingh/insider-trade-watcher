@@ -1,0 +1,110 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "transaction_id": {
+      "maxLength": 120,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+      "title": "Transaction Id",
+      "type": "string"
+    },
+    "revision": {
+      "maximum": 1000,
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "issuer": {
+      "maxLength": 120,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+      "title": "Issuer",
+      "type": "string"
+    },
+    "owner_ids": {
+      "items": {
+        "maxLength": 120,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+        "type": "string"
+      },
+      "maxItems": 20,
+      "minItems": 1,
+      "title": "Owner Ids",
+      "type": "array"
+    },
+    "is_officer": {
+      "title": "Is Officer",
+      "type": "boolean"
+    },
+    "security": {
+      "enum": [
+        "common",
+        "other"
+      ],
+      "title": "Security",
+      "type": "string"
+    },
+    "code": {
+      "maxLength": 4,
+      "minLength": 1,
+      "title": "Code",
+      "type": "string"
+    },
+    "acquisition": {
+      "title": "Acquisition",
+      "type": "boolean"
+    },
+    "market": {
+      "enum": [
+        "open",
+        "private",
+        "unknown"
+      ],
+      "title": "Market",
+      "type": "string"
+    },
+    "transaction_date": {
+      "title": "Transaction Date",
+      "type": "string"
+    },
+    "shares": {
+      "gt": 0,
+      "title": "Shares",
+      "type": "string"
+    },
+    "price": {
+      "ge": 0,
+      "title": "Price",
+      "type": "string"
+    },
+    "currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "footnote": {
+      "default": "",
+      "maxLength": 4000,
+      "title": "Footnote",
+      "type": "string"
+    }
+  },
+  "required": [
+    "transaction_id",
+    "revision",
+    "issuer",
+    "owner_ids",
+    "is_officer",
+    "security",
+    "code",
+    "acquisition",
+    "market",
+    "transaction_date",
+    "shares",
+    "price",
+    "currency"
+  ],
+  "title": "Transaction",
+  "type": "object"
+}

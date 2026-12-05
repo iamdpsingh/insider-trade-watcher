@@ -1,0 +1,40 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "window_days": {
+      "default": 7,
+      "maximum": 90,
+      "minimum": 1,
+      "title": "Window Days",
+      "type": "integer"
+    },
+    "minimum_officers": {
+      "default": 3,
+      "maximum": 20,
+      "minimum": 2,
+      "title": "Minimum Officers",
+      "type": "integer"
+    },
+    "minimum_value": {
+      "default": "0",
+      "ge": 0,
+      "title": "Minimum Value",
+      "type": "string"
+    },
+    "include_private_or_unknown": {
+      "default": true,
+      "title": "Include Private Or Unknown",
+      "type": "boolean"
+    },
+    "currency": {
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    }
+  },
+  "required": [
+    "currency"
+  ],
+  "title": "Options",
+  "type": "object"
+}

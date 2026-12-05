@@ -1,0 +1,111 @@
+{
+  "schema_version": "mdp-request-v1",
+  "dataset_id": "synthetic-v1",
+  "as_of": "2026-12-01T00:00:00Z",
+  "knowledge_mode": "SYSTEM_KNOWN",
+  "records": [
+    {
+      "source_id": "synthetic-1",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "cd28231523fbca639cb458b2dae03ffd98392d39df7f13145b3b405923422800",
+      "payload": {
+        "transaction_id": "tx-0",
+        "revision": 1,
+        "issuer": "SYNTHETIC",
+        "owner_ids": [
+          "A"
+        ],
+        "is_officer": true,
+        "security": "common",
+        "code": "P",
+        "acquisition": true,
+        "market": "open",
+        "transaction_date": "2026-01-10",
+        "shares": "10",
+        "price": "2.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "source_id": "synthetic-2",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "ecfda555deac05976bfe67964b11f75d3a13e271e47f144f22cb04ba0dc5397b",
+      "payload": {
+        "transaction_id": "tx-1",
+        "revision": 1,
+        "issuer": "SYNTHETIC",
+        "owner_ids": [
+          "A"
+        ],
+        "is_officer": true,
+        "security": "common",
+        "code": "P",
+        "acquisition": true,
+        "market": "open",
+        "transaction_date": "2026-01-10",
+        "shares": "10",
+        "price": "2.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "source_id": "synthetic-3",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "130bb758ade7eae16696af14b19a3149411c3e61c3e85323411a8ff1f438fec8",
+      "payload": {
+        "transaction_id": "tx-2",
+        "revision": 1,
+        "issuer": "SYNTHETIC",
+        "owner_ids": [
+          "B"
+        ],
+        "is_officer": true,
+        "security": "common",
+        "code": "P",
+        "acquisition": true,
+        "market": "open",
+        "transaction_date": "2026-01-10",
+        "shares": "10",
+        "price": "2.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "source_id": "synthetic-4",
+      "published_at": "2026-11-01T00:00:00Z",
+      "captured_at": "2026-11-01T00:00:00Z",
+      "rights": "synthetic",
+      "archived_publication_proven": false,
+      "payload_sha256": "095fc6d2ee97ec51fda0bbdb3fb44df26ea0624886be63f396b46e92b9846d06",
+      "payload": {
+        "transaction_id": "tx-3",
+        "revision": 1,
+        "issuer": "SYNTHETIC",
+        "owner_ids": [
+          "C"
+        ],
+        "is_officer": true,
+        "security": "common",
+        "code": "P",
+        "acquisition": true,
+        "market": "open",
+        "transaction_date": "2026-01-10",
+        "shares": "10",
+        "price": "2.50",
+        "currency": "USD"
+      }
+    }
+  ],
+  "options": {
+    "currency": "USD"
+  }
+}
