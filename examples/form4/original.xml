@@ -1,0 +1,12 @@
+<ownershipDocument><documentType>4</documentType><issuer><issuerCik>42</issuerCik></issuer>
+<reportingOwner><reportingOwnerId><rptOwnerCik>12</rptOwnerCik></reportingOwnerId>
+<reportingOwnerRelationship><isOfficer>1</isOfficer></reportingOwnerRelationship></reportingOwner>
+<nonDerivativeTable><nonDerivativeTransaction>
+<securityTitle><value>Common Stock</value></securityTitle>
+<transactionDate><value>2026-01-02</value></transactionDate>
+<transactionCoding><transactionCode>P</transactionCode></transactionCoding>
+<transactionAmounts><transactionShares><value>10</value></transactionShares>
+<transactionPricePerShare><value>12.34</value><footnoteId id="F1"/></transactionPricePerShare>
+<transactionAcquiredDisposedCode><value>A</value></transactionAcquiredDisposedCode></transactionAmounts>
+</nonDerivativeTransaction></nonDerivativeTable>
+<footnotes><footnote id="F1">Weighted average disclosed.</footnote></footnotes></ownershipDocument>
